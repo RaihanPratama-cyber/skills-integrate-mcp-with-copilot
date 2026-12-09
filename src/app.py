@@ -130,3 +130,8 @@ def unregister_from_activity(activity_name: str, email: str):
     # Remove student
     activity["participants"].remove(email)
     return {"message": f"Unregistered {email} from {activity_name}"}
+
+
+# More activity options for students (see issue #2)
+activities["Photography Club"] = {"description": "Learn photography basics and share your best shots", "schedule": "Wednesdays, 3:30 PM - 4:30 PM", "max_participants": 15, "participants": []}
+activities["Cooking Club"] = {"description": "Cook simple, healthy recipes together", "schedule": "Thursdays, 3:30 PM - 5:00 PM", "max_participants": 12, "participants": []}
